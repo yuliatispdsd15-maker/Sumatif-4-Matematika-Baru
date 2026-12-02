@@ -1,0 +1,8 @@
+{
+  "name": "Remix Sumatif 4 Matematika Kelas 6 2026-2027",
+  "description": "Tes Sumatif Matematika Kelas 6 SDN 2 Cupel: Bilangan cacah sampai 1.000.000, Pecahan dan Desimal, Rasio",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
